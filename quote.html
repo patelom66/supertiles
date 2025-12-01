@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Quote - Super Tiles Industries</title>
+  <link rel="stylesheet" href="supertiles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-title">
+    <img src="images/logo.png" alt="Super Tiles Logo" class="logo">
+    <div class="brand-text">
+      <h1>Super Tiles Industries</h1>
+      <p>Premium Paver Blocks & Kerb Stones</p>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <a href="supertiles.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="quote.html" class="active">Get a Quote</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="quote-page">
+  <div class="quote-wrapper">
+    <div class="quote-left">
+      <h2>Request a Quote</h2>
+      <div class="underline"></div>
+      <p>
+        Provide your details and basic requirements and we will calculate an approximate 
+        cost based on the product and area.
+      </p>
+      <ul>
+        <li>Choose product type (paver block or kerb stone).</li>
+        <li>Specify area in sq. ft. or number of pieces.</li>
+        <li>Mention site location for delivery estimation.</li>
+      </ul>
+    </div>
+
+    <div class="quote-card">
+      <h3>Quote Form</h3>
+
+      <form id="quoteForm" action="receipt.html" method="get" class="quote-form-card">
+  <h2>Get a Quote</h2>
+
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="product">Product:</label>
+  <select id="product" name="product" required>
+    <option value="">-- Choose a Product --</option>
+    <option value="Zig-Zag Paver Block">Zig-Zag Paver Block</option>
+    <option value="Square Block">Square Block</option>
+    <option value="Rectangular Block">Rectangular Block</option>
+    <option value="I-Paver Block">I-Paver Block</option>
+    <option value="Curved 2 Side Block">Curved 2 Side Block</option>
+    <option value="Curved 3 Side Block">Curved 3 Side Block</option>
+    <option value="Kerb Stone 12/12/3">Kerb Stone 12/12/3</option>
+    <option value="Kerb Stone 15/12/6">Kerb Stone 15/12/6</option>
+    <option value="Kerb Stone 18/12/4">Kerb Stone 18/12/4</option>
+  </select>
+
+  <label for="quantity">Quantity (sq. ft. or pieces):</label>
+  <input type="number" id="quantity" name="quantity" min="1" required>
+
+  
+  <label for="notes">Additional Notes (optional):</label>
+  <textarea id="notes" name="notes" rows="3" placeholder="Example: Parking area, 60mm thickness, grey & red, delivery timing, etc."></textarea>
+
+  <button type="submit" class="btn-primary">Request Quote</button>
+</form>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+
+  <p>© 2025 Super Tiles Industries | All Rights Reserved</p>
+  <p> The price 
+</footer>
+
+</body>
+</html>

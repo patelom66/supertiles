@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quote Receipt - Super Tiles Industries</title>
+  <link rel="stylesheet" href="supertiles.css">
+  <script defer src="supertiles.js"></script>
+</head>
+
+<body class="invoice-page">
+
+  <div class="invoice-wrapper" id="invoice">
+
+    <!-- HEADER -->
+    <header class="invoice-header">
+      <div class="invoice-brand">
+        <img src="images/logo.png" alt="Super Tiles Logo">
+        <div>
+          <h1>Super Tiles Industries</h1>
+          <p>Premium Paver Blocks & Kerb Stones</p>
+          <p class="invoice-contact">Owner: Bharat Patel • Phone: +91 93270 73308</p>
+        </div>
+      </div>
+
+      <div class="invoice-meta">
+        <p><span>Invoice No:</span> <span id="invoiceNumber"></span></p>
+        <p><span>Date:</span> <span id="invoiceDate"></span></p>
+      </div>
+    </header>
+
+    <!-- CUSTOMER / NOTES -->
+    <section class="invoice-info">
+      <div class="invoice-col">
+        <h2>Customer Details</h2>
+        <p><span>Name:</span> <span id="customerName"></span></p>
+        <p><span>Email:</span> <span id="customerEmail"></span></p>
+      </div>
+
+      <div class="invoice-col">
+        <h2>Project Notes</h2>
+        <p id="customerNotes" class="invoice-notes"></p>
+      </div>
+    </section>
+
+    <!-- ITEM TABLE -->
+    <section class="invoice-table-section">
+      <table class="invoice-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Rate (₹)</th>
+            <th>Quantity</th>
+            <th>Subtotal (₹)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td id="productName"></td>
+            <td>₹ <span id="productRate"></span></td>
+            <td><span id="productQty"></span></td>
+            <td>₹ <span id="productSubtotal"></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section class="invoice-summary-section">
+      <div class="invoice-summary">
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span>₹ <span id="summarySubtotal"></span></span>
+        </div>
+        <div class="summary-row">
+          <span>GST (18%):</span>
+          <span>₹ <span id="summaryGST"></span></span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery Charge (within 500m):</span>
+          <span>₹ <span id="summaryDelivery"></span></span>
+        </div>
+        <div class="summary-row total">
+          <span>Grand Total:</span>
+          <span>₹ <span id="summaryTotal"></span></span>
+        </div>
+      </div>
+    </section>
+
+    \>
+    <section class="invoice-disclaimer">
+      <p><strong>Important Notice:</strong> Prices shown in this quotation are approximate and may vary depending on fluctuations in cement and raw material costs at the time of purchase. Final rates will be confirmed before order processing.</p>
+    </section>
+
+    <section class="invoice-footer">
+      <div class="signature-box">
+        <p>Customer Signature</p>
+      </div>
+      <div class="signature-box">
+        <p>For Super Tiles Industries</p>
+      </div>
+    </section>
+
+  </div>
+
+  
+  <div class="invoice-actions no-print">
+  <button id="downloadPdfBtn" class="btn-download">
+      ⬇ Download PDF
+  </button>
+
+  <a href="products.html" class="btn-back">
+      ← Back to Products
+  </a>
+</div>
+
+
+</body>
+</html>
